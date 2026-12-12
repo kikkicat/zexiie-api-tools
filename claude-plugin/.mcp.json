@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "zexiie": {
+      "type": "http",
+      "url": "https://api.zexiie.com/mcp",
+      "headers": { "Authorization": "Bearer ${ZEXIIE_API_KEY}" }
+    }
+  }
+}

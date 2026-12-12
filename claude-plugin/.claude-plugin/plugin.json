@@ -1,0 +1,10 @@
+{
+  "name": "zexiie",
+  "version": "1.0.0",
+  "description": "Remove image backgrounds with the ZEXIIE API: cut-outs, jobs for big batches, and your credits.",
+  "author": { "name": "ZEXIIE", "url": "https://zexiie.com" },
+  "homepage": "https://zexiie.com/api",
+  "repository": "https://github.com/kikkicat/zexiie-api-tools",
+  "license": "MIT",
+  "keywords": ["background removal", "remove background", "cut out", "images", "mcp"]
+}

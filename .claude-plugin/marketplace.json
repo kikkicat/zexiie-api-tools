@@ -1,0 +1,17 @@
+{
+  "name": "zexiie",
+  "owner": {
+    "name": "ZEXIIE",
+    "url": "https://zexiie.com"
+  },
+  "metadata": {
+    "description": "ZEXIIE background removal for Claude."
+  },
+  "plugins": [
+    {
+      "name": "zexiie",
+      "source": "./claude-plugin",
+      "description": "Remove image backgrounds with the ZEXIIE API: cut-outs, jobs for big batches, and your credits."
+    }
+  ]
+}
